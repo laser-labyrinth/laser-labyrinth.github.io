@@ -1,4 +1,4 @@
-# visa-guide-app.github.io
+# laser-labyrinth.github.io
 
-Webseiten zu den Apps: [Laser-Labyrinth](https://visa-guide-app.github.io/laser-labyrinth/) (Hilfe, Datenschutzerklärung, Impressum).
-Quelle: Ordner `website/` im Projekt laser-labyrinth.
+Webseite zum Spiel Laser-Labyrinth: https://laser-labyrinth.github.io (Hilfe, Datenschutzerklärung, Impressum).
+Quelle: Ordner `website/` im Repository laser-labyrinth.
